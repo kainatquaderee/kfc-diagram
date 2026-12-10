@@ -6,9 +6,10 @@
 // but drawio-desktop's command-line export does (messages 'import',
 // 'import-success', 'import-error'), and so do headless tools that use the
 // hosted page (file input, #doneDiv, window.importResXML).
+// The desktop app's UA product token is "KFCDiagram" (see bootstrap.js).
 var mxIsElectron = navigator.userAgent != null &&
 	navigator.userAgent.toLowerCase().indexOf(' electron/') > -1 && 
-	navigator.userAgent.indexOf(' draw.io/') > -1;
+	navigator.userAgent.indexOf(' KFCDiagram/') > -1;
 /**
  * Adds meta tag to the page.
  */

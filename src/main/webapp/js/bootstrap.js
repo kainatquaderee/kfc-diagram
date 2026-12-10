@@ -117,9 +117,12 @@ if ((urlParams['embed'] == '1' || urlParams['embedInline'] == '1') &&
     })();
 }
 
-// Global variable for desktop
+// Global variable for desktop. Electron writes the app's product name into the
+// UA as the product token, so "KFC Diagram" arrives as "KFCDiagram" (spaces are
+// not allowed in a UA token and are dropped). This is what tells the editor it
+// runs in our desktop app rather than a browser.
 var mxIsElectron = navigator.userAgent != null && navigator.userAgent.toLowerCase().indexOf(' electron/') > -1 && 
-                    navigator.userAgent.indexOf(' draw.io/') > -1;
+                    navigator.userAgent.indexOf(' KFCDiagram/') > -1;
 
 // Redirects page if required
 if (urlParams['dev'] != '1')
