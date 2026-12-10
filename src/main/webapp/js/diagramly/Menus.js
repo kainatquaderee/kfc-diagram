@@ -2047,19 +2047,12 @@
 		
 		editorUi.actions.addAction('support...', function()
 		{
-			if (EditorUi.isElectronApp)
-			{
-				editorUi.openLink('https://github.com/jgraph/drawio-desktop/wiki/Getting-Support');
-			}
-			else
-			{
-				editorUi.openLink('https://github.com/jgraph/drawio/wiki/Getting-Support');
-			}
+			editorUi.openLink('https://github.com/[CUSTOM_REDACTED]/kfc-diagram-desktop/issues');
 		});
 
 		editorUi.actions.addAction('downloadDesktop...', function()
 		{
-			editorUi.openLink('https://get.diagrams.net/');
+			editorUi.openLink('https://github.com/[CUSTOM_REDACTED]/kfc-diagram-desktop/releases/latest');
 		});
 
 		editorUi.actions.addAction('exportOptionsDisabled...', function()
@@ -2110,20 +2103,13 @@
 			}
 			else
 			{
-				editorUi.openLink('https://app.diagrams.net/shortcuts.svg');
+				editorUi.openLink('shortcuts.svg');
 			}
 		});
 		
 		editorUi.actions.addAction('quickStart...', function()
 		{
-			if ('ac.draw.io' === window.location.hostname)
-			{
-				editorUi.openLink('https://www.youtube.com/watch?v=s5BG0705MHU');
-			}
-			else
-			{
-				editorUi.openLink('https://www.youtube.com/watch?v=AwGG115DfGg');
-			}
+			editorUi.openLink('https://[CUSTOM_REDACTED].github.io/kfc-diagram/');
 		});
 		
 		editorUi.actions.addAction('styleRules...', function()
@@ -3089,7 +3075,7 @@
 				{
 					editorUi.actions.addAction('website...', function()
 					{
-						editorUi.openLink('https://www.drawio.com');
+						editorUi.openLink('https://[CUSTOM_REDACTED].github.io/kfc-diagram/');
 					});
 					
 					editorUi.actions.addAction('check4Updates', function()

@@ -307,7 +307,7 @@ App.storages[App.MODE_TRELLO] = {client: 'trello', title: 'trello', char: 'T',
 	url: 'https://trello.com/'};
 App.storages[App.MODE_DEVICE] = {title: 'device', logo: 'osa_drive-harddisk.png',
 	// Configurable (see Init.js)
-	get url() { return window.DRAWIO_APP_ICON_URL || 'https://get.draw.io/'; }};
+	get url() { return window.DRAWIO_APP_ICON_URL || 'https://[CUSTOM_REDACTED].github.io/kfc-diagram/'; }};
 App.storages[App.MODE_BROWSER] = {title: 'browser', logo: 'osa_database.png'};
 
 /**
@@ -3114,9 +3114,8 @@ App.prototype.isChromelessDiagramPadded = function()
  */
 App.prototype.searchHelp = function(prompt, noLog)
 {
-	var link = 'https://www.drawio.com/search?src=' +
-		(EditorUi.isElectronApp ? 'DESKTOP' : encodeURIComponent(location.host)) + 
-			'&search=' + encodeURIComponent(prompt);
+	var link = 'https://github.com/[CUSTOM_REDACTED]/kfc-diagram/issues?q=' +
+		encodeURIComponent(prompt);
 	this.openLink(link);
 	
 	// Words of the omnibox are not logged (Simple Modern, see SimpleHelp.js)
@@ -3144,7 +3143,7 @@ App.prototype.showDownloadDesktopBanner = function()
 {
 	this.showBanner('DesktopFooter', mxResources.get('downloadDesktop'), mxUtils.bind(this, function()
 	{
-		this.openLink('https://get.diagrams.net/');
+		this.openLink('https://github.com/[CUSTOM_REDACTED]/kfc-diagram-desktop/releases/latest');
 	}), true, true);
 };
 
@@ -3468,8 +3467,8 @@ App.termsVersion = '1.4';
 /**
  * The pages the Terms of Use notice links to.
  */
-App.termsUrl = 'https://www.drawio.com/trust/terms-of-use';
-App.privacyUrl = 'https://www.drawio.com/trust/';
+App.termsUrl = 'https://github.com/[CUSTOM_REDACTED]/kfc-diagram-desktop';
+App.privacyUrl = 'https://github.com/[CUSTOM_REDACTED]/kfc-diagram-desktop';
 
 /**
  * Key of the record of the Terms of Use accepted in this browser:
@@ -4521,7 +4520,7 @@ App.prototype.getThumbnail = function(width, fn, border)
  * Opens the URL of the current file, or of its folder if Alt is pressed, or
  * the start page of the storage of the current file. For files on the device
  * or in the browser and with no file open, opens DRAWIO_APP_ICON_URL if it
- * is set (Init.js, eg. a self-hosted instance), else the draw.io website.
+ * is set (Init.js, eg. a self-hosted instance), else the KFC website.
  */
 App.prototype.appIconClicked = function(evt)
 {
@@ -4535,7 +4534,7 @@ App.prototype.appIconClicked = function(evt)
 	if (url == null)
 	{
 		url = (storage != null && storage.url != null) ? storage.url :
-			(window.DRAWIO_APP_ICON_URL || 'https://www.drawio.com/');
+			(window.DRAWIO_APP_ICON_URL || 'https://[CUSTOM_REDACTED].github.io/kfc-diagram/');
 	}
 
 	this.openLink(url);

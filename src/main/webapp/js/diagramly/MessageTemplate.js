@@ -499,12 +499,12 @@ EditorUi.prototype.reloadApp = function()
 };
 
 /**
- * The pages of About draw.io as tertiary actions: the website, the Terms of
- * Use and the Privacy Policy (the pages of the notice of the start).
+ * The pages of About KFC Diagram as tertiary actions: the website, the Terms
+ * of Use and the Privacy Policy (the pages of the notice of the start).
  */
 EditorUi.prototype.getAboutLinks = function()
 {
-	var links = [{label: mxResources.get('website'), url: 'https://www.drawio.com'}];
+	var links = [{label: mxResources.get('website'), url: 'https://[CUSTOM_REDACTED].github.io/kfc-diagram/'}];
 
 	if (typeof App !== 'undefined' && App.termsUrl != null && App.privacyUrl != null)
 	{
