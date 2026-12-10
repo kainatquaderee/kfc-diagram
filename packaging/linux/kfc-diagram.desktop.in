@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KFC Diagram
+GenericName=Diagram Editor
+Comment=Create and edit KFC (.kfc) diagrams
+Exec=@EXEC@
+Icon=@ICON@
+Terminal=false
+Categories=Graphics;Office;
+MimeType=application/x-kfc;
+StartupNotify=true

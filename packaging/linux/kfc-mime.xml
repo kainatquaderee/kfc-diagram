@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-kfc">
+    <comment>KFC Diagram</comment>
+    <comment xml:lang="en">KFC Diagram</comment>
+    <sub-class-of type="application/xml"/>
+    <glob pattern="*.kfc"/>
+    <icon name="kfc-diagram"/>
+  </mime-type>
+</mime-info>
