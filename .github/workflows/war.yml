@@ -27,4 +27,4 @@ jobs:
     - name: Create Release
       uses: softprops/action-gh-release@v1
       with:
-        files: build/draw.war
+        files: build/kfc.war

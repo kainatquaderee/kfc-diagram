@@ -34,7 +34,7 @@ ant -f etc/build/build.xml war
 ## Build
 
 ```sh
-ant -f etc/build/build.xml war      # -> build/draw.war
+ant -f etc/build/build.xml war      # -> build/kfc.war
 ```
 
 Needs a JDK, ant, and node.
