@@ -446,7 +446,7 @@ if (isLocalStorage && urlParams['channel'] != null)
 // styles/ are public: the desktop app is offered the theme only where this
 // is not none (Editor.isFusionThemeDesktop), so that it does not start or
 // offer a theme whose stylesheet it does not have.
-var mxFusionThemeBuild = 'none';
+var mxFusionThemeBuild = 'kfc';
 
 // Preloads the stylesheet of the theme Fusion if the URL or the stored theme
 // starts a session of it, so that it loads next to app.min.js instead of
@@ -487,9 +487,7 @@ var mxFusionThemeBuild = 'none';
             window.location.hostname == 'viewer.diagrams.net';
         var fusionHosts = ['app.diagrams.net', 'preprod.diagrams.net'];
         var fusionBuild = mxFusionThemeBuild;
-        var offered = fusionHosts.indexOf(window.location.hostname) >= 0 ||
-            /(^|\.)drawio-dev\.pages\.dev$/.test(window.location.hostname) ||
-            (mxIsElectron && fusionBuild != 'none');
+        var offered = true;
 
         if (ui == null && (urlParams['test'] == '1' || offered) &&
             isLocalStorage && urlParams['embed'] != '1' && !lightbox)

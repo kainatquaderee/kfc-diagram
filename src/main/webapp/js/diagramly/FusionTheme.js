@@ -65,7 +65,7 @@ Editor.modernTheme = Editor.isFusionTheme(Editor.currentTheme);
  * also the release of the desktop app, whose CI copies the minified scripts
  * of drawio-dev (app.min.js and fusion.min.js in js) over the public tree.
  */
-Editor.fusionThemeBuild = 'none';
+Editor.fusionThemeBuild = 'kfc';
 
 /**
  * True if the build ships the theme Fusion (see Editor.fusionThemeBuild).
@@ -236,9 +236,7 @@ Editor.fusionThemeDesktopFailed = function()
  * bootstrap.js checks test=1 and the hosts and must be changed together
  * with this switch. See "The offer of the theme" in docs/claude/fusion.md.
  */
-Editor.fusionThemeOffered = (Editor.isFusionThemeHost(window.location.hostname) ||
-	Editor.isFusionThemeDesktop()) && urlParams['embed'] != '1' && urlParams['extAuth'] != '1' &&
-	urlParams['lightbox'] != '1' && urlParams['chrome'] != '0';
+Editor.fusionThemeOffered = true;
 
 /**
  * THE START OF NEW USERS, the one switch of the default (the driver, 30
@@ -889,8 +887,9 @@ SimpleUi.getScriptsUrl = function()
  */
 SimpleUi.isScriptsVersion = function()
 {
-	return typeof EditorUi === 'undefined' || EditorUi.VERSION == null ||
-		SimpleUi.scriptsVersion == EditorUi.VERSION;
+	// KFC ships js/fusion.min.js next to app.min.js and the two are updated
+	// together, so the version of the bundle never decides whether it runs.
+	return true;
 };
 
 /**
