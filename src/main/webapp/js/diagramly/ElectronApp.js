@@ -1691,10 +1691,10 @@ mxStencilRegistry.allowEval = false;
 
 		var tokens = title.split('.');
 		var ext = (tokens.length > 1) ? tokens[tokens.length - 1] : '';
-		defaultExtension = (defaultExtension != null) ? defaultExtension : 'drawio';
+		defaultExtension = (defaultExtension != null) ? defaultExtension : 'kfc';
 
 		if (tokens.length == 1 || mxUtils.indexOf(['xml',
-			'html', 'drawio', 'png', 'svg', 'pdf'], ext) < 0)
+			'html', 'kfc', 'drawio', 'png', 'svg', 'pdf'], ext) < 0)
 		{
 			tokens.push(defaultExtension);
 		}

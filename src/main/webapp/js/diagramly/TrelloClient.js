@@ -54,7 +54,7 @@ TrelloClient.prototype.authenticate = function(fn, error, force)
 		Trello.authorize(
 		{
 			type: 'popup',
-			name: 'draw.io',
+			name: 'KFC Diagram',
 			scope:
 			{
 				read: 'true',
